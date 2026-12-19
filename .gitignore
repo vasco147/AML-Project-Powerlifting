@@ -1,7 +1,8 @@
 # Large input data and private research workbook
 data/raw/
-data/processed/
+data/processed/*
 *.parquet
+!data/processed/elite_history.parquet
 *.csv
 *.xlsx
 *.xls
