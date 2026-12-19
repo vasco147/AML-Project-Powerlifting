@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+plotly
+ipython
+openpyxl
+pyarrow
+nbformat
+gdown
+streamlit
+jupyterlab

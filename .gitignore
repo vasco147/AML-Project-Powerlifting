@@ -1,0 +1,18 @@
+# Large input data and private research workbook
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Local environment and notebook metadata
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+.streamlit/secrets.toml
