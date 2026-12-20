@@ -18,10 +18,10 @@ Elite peak performances appear more balanced in the raw comparison. After condit
 
 | File | Purpose |
 | --- | --- |
-| [Final report (PDF)](report/AML_Powerlifting_Report_Final.pdf) | Six-page scientific report with figures and conclusions |
+| [Final report (PDF)](report/AML_Powerlifting_Report_Final.pdf) | Seven-page scientific report with figures, conclusions and appendix |
 | [Main notebook](notebooks/01_powerlifting_main.ipynb) | Data preparation, normalization, profiles, elite comparison, bootstrap and career analysis |
 | [Supplementary notebook](notebooks/02_supplementary_analysis.ipynb) | Detailed diagnostics, alternative clustering and exploratory models |
-| [Athlete Explorer](streamlit/app.py) | Interactive competition histories for the elite cohort |
+| [Athlete Explorer](https://aml-project-powerlifting.streamlit.app) ([source code](streamlit/app.py)) | Interactive competition histories for the elite cohort |
 | [Figures](figures/) | Three figures used in the report |
 
 ## Reproduce the analysis
@@ -31,7 +31,7 @@ Elite peak performances appear more balanced in the raw comparison. After condit
 1. [Open the main notebook](https://colab.research.google.com/drive/1wnYKrYfmN8JxxAeSOYfkuj2r18mdEh9F), choose **Runtime → Run all**.
 2. [Open the supplementary notebook](https://colab.research.google.com/drive/1n2WDxsl8AKNxEun9roXGjzvzNzI0E1Kb), choose **Runtime → Run all**.
 
-Both notebooks download the pinned public OpenIPF snapshot automatically if needed and verify its size and SHA-256 checksum. The optional private synthetic workbook is not needed for the main study. The runtime depends on the network and machine; allow several minutes or more.
+Both notebooks download the pinned public OpenIPF snapshot automatically if needed and verify its size and SHA-256 checksum. The optional private synthetic workbook is not needed for the main study; archived aggregate anthropometric and Ridge results remain available in Markdown even when the optional cells are skipped. Both notebooks were executed end to end on the pinned public data without recorded Python errors. The runtime depends on the network and machine; allow several minutes or more.
 
 ### Local environment
 
@@ -48,7 +48,7 @@ Open and run the notebooks in the order above. The default data location is `dat
 
 ### Streamlit Athlete Explorer
 
-The app ships with a compact, public-data-derived elite history snapshot (5,254 entries, 399 athletes), so you can run it immediately from the repository root:
+[Open the deployed Athlete Explorer](https://aml-project-powerlifting.streamlit.app). The app ships with a compact, public-data-derived elite history snapshot (5,254 entries, 399 athletes), so you can run it immediately from the repository root:
 
 ```bash
 streamlit run streamlit/app.py
